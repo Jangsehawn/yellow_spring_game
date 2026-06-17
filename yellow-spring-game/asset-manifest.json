@@ -1,0 +1,11 @@
+{
+  "game": "노란 봄의 끝에서",
+  "engine": "Phaser 3",
+  "resolution": "960x540",
+  "platform": [
+    "iPhone Safari",
+    "PC Browser"
+  ],
+  "entry": "index.html",
+  "notes": "Static hosting ready. Uses Phaser CDN."
+}
